@@ -1,0 +1,12 @@
+# Compiled C++ files
+*.out
+*.o
+*.dSYM/
+a.out
+
+# Build output folders
+output/
+build/
+
+# macOS files
+.DS_Store
